@@ -1,0 +1,10 @@
+{
+  "name": "com.finkgames.pressshow",
+  "version": "0.1.0",
+  "displayName": "FinkGames Press Show",
+  "description": "Reusable hold-and-toggle reveal interaction system for Unity.",
+  "unity": "6000.0",
+  "author": {
+    "name": "FinkGames"
+  }
+}
